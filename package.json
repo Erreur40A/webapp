@@ -1,0 +1,11 @@
+{
+  "name": "jsau-webapp",
+  "version": "1.0.0",
+  "description": "wabapp du projet de JSAU",
+  "main": "index.js",
+  "scripts": {
+    "test:ci": "echo 'Bonjour'"
+  },
+  "author": "Jibril DOUZI",
+  "license": "ISC"
+}
