@@ -2,6 +2,10 @@ node_modules
 dist
 *.min.*
 *.map
-*.boudle.*
+*.bundle.*
 *chunck*
 *coverage*
+ressources
+photos
+.env
+.vscode
