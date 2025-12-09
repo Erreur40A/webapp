@@ -8,7 +8,7 @@
   const first = computed(() => props.images[0])
 
   const imageUrl = computed(() => {
-    //if (!first.value || !first.value.chemin) return ""
+    if (!first.value || !first.value.chemin) return ""
     return `/photos/${first.value.chemin.split("/").pop()}`
   })
 </script>
