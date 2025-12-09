@@ -5,10 +5,9 @@
 
   const observations = ref([])
 
-  onMounted(() => {
-    fetch("/api/observations/")
-      .then(res => res.json())
-      .then(lesObservations => observations.value = lesObservations)
+  onMounted( async () => {
+    const lesObservations = await fetch("/api/observations/")
+    observations.value = await lesObservations.json()
   })
 </script>
 
