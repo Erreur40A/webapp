@@ -12,13 +12,13 @@
     <p><a href="/">Retourner à la page d'accueil</a></p>
     <ul class="observations">
         <li v-for="obs in observations" :key="obs.id">
-            <a :href="`observations/${obs.id}`" class="observations-link">
+            <router-link :to="`/observations/${obs.id}`" class="observations-link">
                 <div class="observation">
                     <img v-if="obs.chemin" :src="`/photos/${obs.chemin.split('/').pop()}`" alt="Observation" width="240" height="240">
                     
                     <span>Voir plus de détail</span>
                 </div>
-            </a>
+            </router-link>
         </li>
     </ul>
 </template>
