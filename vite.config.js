@@ -15,4 +15,8 @@ export default defineConfig({
       '@': fileURLToPath(new URL('./src', import.meta.url))
     },
   },
+  build: {
+    outDir: '/usr/local/www/jsau-webapp/dist',
+	emptyOutDir: true
+  }
 })
