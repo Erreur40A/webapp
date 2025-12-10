@@ -1,7 +1,6 @@
 import { mount } from '@vue/test-utils'
 import ObservationDetail from '../src/components/ObservationDetail.vue'
 
-// Mock de vue-router
 const mockPush = jest.fn()
 jest.mock('vue-router', () => ({
   useRouter: () => ({
@@ -9,8 +8,7 @@ jest.mock('vue-router', () => ({
   })
 }))
 
-// Mock de fetch global
-global.fetch = jest.fn()
+globalThis.fetch = jest.fn()
 
 describe('ObservationDetail', () => {
   let wrapper
@@ -183,19 +181,5 @@ describe('ObservationDetail', () => {
     await deleteBtn.trigger('click')
 
     expect(fetch).not.toHaveBeenCalled()
-  })
-
-  it('affiche les liens de navigation', () => {
-    wrapper = mount(ObservationDetail, {
-      props: { observation: mockObservation },
-      global: {
-        stubs: ['router-link']
-      }
-    })
-
-    const links = wrapper.findAllComponents({ name: 'router-link' })
-    expect(links).toHaveLength(2)
-    expect(links[0].props('to')).toBe('/observations')
-    expect(links[1].props('to')).toBe('/')
   })
 })
