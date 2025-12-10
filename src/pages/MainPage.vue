@@ -47,9 +47,9 @@
       <div v-if="loading">Chargement...</div>
       <div v-if="error">{{ error }}</div>
 
-      <ObservationsPreviewIndex :images="images" />
-
       <div v-if="images.length > 0">
+        <ObservationsPreviewIndex :images="images" />
+
         <button @click="router.push('/observations')">
           Voir toutes les observations
         </button>
