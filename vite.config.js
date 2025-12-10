@@ -17,6 +17,6 @@ export default defineConfig({
   },
   build: {
     outDir: '/usr/local/www/jsau-webapp/dist',
-	emptyOutDir: true
+	  emptyOutDir: true
   }
 })
