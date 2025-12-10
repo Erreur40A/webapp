@@ -13,8 +13,8 @@
     "lint:fix": "npx eslint --fix src/**/*.js",
     "pretest:ci": "npm run lint",
     "posttest": "npm run lint",
-    "test": "NODE_OPTIONS=--experimental-vm-modules jest --coverage",
-    "test:ci": "NODE_OPTIONS=--experimental-vm-modules jest --coverage"
+    "test": "jest --coverage",
+    "test:ci": "jest --coverage"
   },
   "dependencies": {
     "@12100516/jsau-npmpackage": "1.2.0",
@@ -22,14 +22,17 @@
     "vue-router": "4.6.3"
   },
   "devDependencies": {
+    "@babel/preset-env": "7.28.5",
     "@eslint/js": "9.39.1",
     "@vitejs/plugin-vue": "^6.0.0",
     "@vue/test-utils": "2.4.6",
     "@vue/vue3-jest": "29.2.6",
+    "babel-jest": "29.7.0",
     "eslint": "9.39.1",
     "globals": "16.5.0",
     "jest": "29.7.0",
     "jest-environment-jsdom": "29.7.0",
+    "jsdom": "27.3.0",
     "nock": "14.0.10",
     "stylelint": "16.26.1",
     "vite": "^7.0.0",
