@@ -15,18 +15,6 @@
 
 <template>
   <div class="observation">
-    <img :src="imageUrl" alt="Observation"/>
+    <img :src="imageUrl" alt="Observation" width="240px" height="240px"/>
   </div>
 </template>
-
-<style scoped>
-.observation {
-  width: 240px;
-  height: 240px;
-}
-
-.observation img{
-  width: 100%;
-  height: 100%;
-}
-</style>
