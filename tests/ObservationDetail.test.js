@@ -182,4 +182,4 @@ describe('ObservationDetail', () => {
 
     expect(fetch).not.toHaveBeenCalled()
   })
-})
+}) 
